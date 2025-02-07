@@ -1,8 +1,17 @@
-From terminal:  
+
+
+
+## Install  
+Launching the app once registers the extension, the plug-in itself stays within the app bundle.  
+
+## Uninstall  
+Delete the app.  
+
+## Update  
+Replace the older app by the newer app.  
+
+
   
-to force reloading Generators list:  
-`qlmanage -r`
- 
- 
-to reset thumbnail disk cache:  
-`qlmanage -r cache`
+
+FYI macOS looks for the extension inside the app, at the location from which it was launched the first time, so if you move it, a relaunch is needed.  
+It makes sense to overwrite or delete previous versions to prevent conflict. 
