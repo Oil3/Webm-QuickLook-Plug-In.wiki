@@ -8,7 +8,7 @@ Launching the app once registers the extension, the plug-in itself stays within 
 Delete the app.  
 
 ## Update  
-Replace the older app by the newer app.  
+Replace the older app by the newer app, in the same location.
 
 
   
