@@ -1,6 +1,6 @@
 Most issues come from `conflicting` versions: having more than one app and Quicklook/macOS not choosing the latest one.  
 
-The latest version can be distinguished because there is a visual difference in the Finder panel between the latest stable version and other version:
+The latest version can be distinguished because there is a visual difference in the Finder panel between the latest stable version and other version:  
 `1.` do you see a Finder panel preview `with the 'round' play icon` and with `no scrollbars` like in this screenshot? 
 
 ![Image](https://github.com/user-attachments/assets/8735f728-415d-4b21-83a7-17ec4b8be5d0)
