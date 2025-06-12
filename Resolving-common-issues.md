@@ -1,4 +1,6 @@
 Most issues come from `conflicting` versions: having more than one app and Quicklook/macOS not choosing the latest one.  
+// TODO: Update the paragraphs  to v2.1
+// Below are debugging steps we tried in the past. // TODO: Complete the paragraphs.
 
 The latest version can be distinguished because there is a visual difference in the Finder panel between the latest stable version and other version:  
 `1.` do you see a Finder panel preview `with the 'round' play icon` and with `no scrollbars` like in this screenshot? 
